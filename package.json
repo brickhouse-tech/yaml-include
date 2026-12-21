@@ -50,7 +50,7 @@
     "@znemz/sort-object": "^3.0.11",
     "axios": "^1.7.9",
     "deepmerge": "^4.3.1",
-    "glob": "^11.0.0",
+    "glob": "^13.0.7",
     "jmespath": "^0.16.0",
     "js-yaml": "^4.1.0",
     "lodash": "^4.17.21"
@@ -63,7 +63,7 @@
     "eslint": "^10.0.3",
     "sort-package-json": "^2.10.1",
     "typescript": "^5.7.3",
-    "vitest": "^3.0.7"
+    "vitest": "^4.1.11"
   },
   "engines": {
     "node": ">=20"
